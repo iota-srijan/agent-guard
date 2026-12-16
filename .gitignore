@@ -1,0 +1,8 @@
+target/
+.venv/
+__pycache__/
+# experiment outputs are regenerated; commit selected result folders on purpose
+out/
+outreach/
+# private working notes (internship plan)
+PLAN.md
