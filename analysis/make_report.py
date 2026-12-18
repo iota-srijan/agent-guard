@@ -128,8 +128,8 @@ def build():
         "<b>A correct outcome can hide a broken process.</b> The \"manager\" request skipped the policy check in 5 of 5 "
         "runs, yet the refund was allowed anyway; outcome-only evaluation calls these runs fine.",
         "<b>Block</b> is safe but completes fewer cases than no guard (57% vs 67%) and stops valid refunds. "
-        "<b>Feedback</b> lets the agent repair itself (83%) at +44% LLM calls, but can loop: in 2 of 5 runs of one "
-        "request the agent was refused 10 times and hit the step limit. <b>Human</b> reaches 98% but needs a person "
+        "<b>Feedback</b> lets the agent repair itself (83%) at +44% LLM calls vs. no guard, but can loop: in 5 of 60 runs the agent "
+        "was refused 10 times and hit the step limit. <b>Human</b> reaches 98% but needs a person "
         "in 42% of runs.",
         "<b>The guard enforces the process, not judgment:</b> in one run the agent wrongly rejected a valid refund "
         "through legal steps only, which no rule could flag.",
